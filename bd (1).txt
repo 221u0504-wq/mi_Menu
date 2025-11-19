@@ -1,0 +1,20 @@
+CREATE DATABASES DB;
+Use DB;
+CREATE TABLE `alumnos` (
+  `codigo` int(11) NOT NULL,
+  `nombre` varchar(50) NOT NULL,
+  `email` varchar(70) NOT NULL,
+  `codigocurso` int(11) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+
+ALTER TABLE `alumnos`
+  ADD PRIMARY KEY (`codigo`);
+
+
+ALTER TABLE `alumnos`
+  MODIFY `codigo` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;COMMIT;
+
+CREATE USER 'karla'@'localhost' IDENTIFIED BY 'karla';
+GRANT ALL PRIVILEGES ON *.* TO 'karla'@'localhost' WITH GRANT OPTION;
+FLUSH PRIVILEGES;

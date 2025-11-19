@@ -1,0 +1,45 @@
+﻿<html>
+<head>
+<title>Problema</title>
+<link rel="stylesheet" type="text/css" href="estilos.css">
+</head>
+<body>
+<center>
+       <form>
+<?php
+$conexion=mysqli_connect("localhost","michelle","michelle","escuela") or
+    die("Problemas con la conexión");
+
+$registros=mysqli_query($conexion,"select codigo,nombre, email, codigocurso
+                        from alumnos") or
+  die("Problemas en el select:".mysqli_error($conexion));
+
+while ($reg=mysqli_fetch_array($registros))
+{
+  echo "Codigo:".$reg['codigo']."<br>";
+  echo "Nombre:".$reg['nombre']."<br>";
+  echo "Mail:".$reg['email']."<br>";
+  echo "Curso:";
+  switch ($reg['codigocurso']) {
+    case 1:echo "PHP";
+           break;
+    case 2:echo "ASP";
+           break;
+    case 3:echo "JSP";
+           break;
+  }
+  echo "<br>";
+  echo "<hr>";
+}
+
+mysqli_close($conexion);
+?>
+<a href="index.html">
+            <div class="inicio">
+                INICIO
+            </div>
+        </a>
+</form>
+</center>
+</body>
+</html>

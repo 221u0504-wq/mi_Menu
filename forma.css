@@ -1,0 +1,135 @@
+a{
+	text-decoration: none;
+}
+
+body {
+  background-image: url('zelda.jpg'); 
+  background-repeat: no-repeat; 
+  background-size:cover;
+  background-attachment: fixed;
+  background-position: center; 
+  min-height: auto;
+  margin: 0%;
+}
+
+h2{
+	font-weight: 600;
+}
+h3{
+	font-weight: 350;
+}
+
+
+form{
+  background: rgba(33, 139, 51, 0.493); 
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(26, 187, 112, 0.616); 
+  box-shadow: 0 8px 32px 0 rgba(30, 117, 34, 0.37);
+
+  border-radius: 20px;
+  padding: 30px;
+  width: 450px; 
+  position:fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+
+input[type = text]{
+	width: 90%;
+	margin-bottom: 10%;
+	height: 40px;
+	font-size: 130%;
+	color: #092c06;
+}
+
+
+input[type = submit]{
+	width: 40%;
+	padding: 3%;
+	font-size: 120%;
+	border: none;
+	background: #44e459;
+	box-shadow: 5px 5px 10px rgba(13, 81, 158, 0.397);
+	border-radius: 10px;
+}
+
+input[type = submit]:hover{
+	background: #30ed30;
+	color: white;
+}
+
+
+
+.mi_boton{
+	margin: 2%;
+	padding: 3%;
+	color: white;
+	background: rgb(50, 145, 100);
+	width: 20%;
+	text-decoration: none;
+	border-radius: 10px;
+	display: grid;
+  	gap: 9px;
+  	justify-content: center;
+  	max-width: 200px; 
+ 	margin: 4px auto;
+}
+.mi_boton:hover{
+	background: #30ed7f;
+}
+
+
+.inicio{
+	display: inline;
+	margin: 2%;
+	padding: 3%;
+	padding-top: 1%;
+	padding-bottom: 1%;
+	
+
+	font-size: 130%;
+	color: white;
+	font-family: 'ADLaM Display';
+	
+	background: rgb(59, 73, 123);
+	width: 20%;
+	text-decoration: none;
+	border-radius: 10px;
+}
+.inicio:hover{
+	background: #66ed30;
+}
+
+select[name="codigocurso"] 
+{
+ {
+	width: 200px;
+	padding: 10px;
+	border: 2px solid #309333;
+	border-radius: 5px;
+	font-size: 16px;
+	color: #333;
+	background-color: #f9f9f9;
+  }
+   
+   select[name="codigocurso"] option {
+	font-size: 14px;
+	color: #1e9131;
+	background-color: #FFFFFF;
+  }
+   
+   select[name="codigocurso"]:focus {
+	border-color: #f80707d1;
+	outline: none;
+	
+  }
+ 
+
+	width: 100%;
+}
+
